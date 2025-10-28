@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap"
+      rel="stylesheet"
+    />
+    <title>Jimi's Guitar Shop - Free Lesson</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "New Rocker", cursive;
+        background-color: #000;
+        color: white;
+      }
+
+      .back-button {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        background-color: rgba(255, 255, 255, 0.2);
+        border: 3px solid white;
+        padding: 10px 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        z-index: 100;
+      }
+
+      .back-button:hover {
+        background-color: rgba(255, 255, 255, 0.4);
+      }
+
+      .back-button::before {
+        content: "←";
+        color: white;
+        font-size: 2rem;
+        font-weight: bold;
+      }
+
+      main {
+        display: flex;
+        min-height: 100vh;
+      }
+
+      .shop-image {
+        flex: 1;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        min-height: 1100px;
+      }
+
+      .shop-image::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(
+          to right,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.8) 100%
+        );
+      }
+
+      .lesson-content {
+        flex: 1;
+        background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+        padding: 60px 80px;
+        overflow-y: auto;
+      }
+
+      .lesson-content h1 {
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 30px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+
+      .lesson-content h2 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+        text-align: center;
+        font-style: italic;
+      }
+
+      .intro-text {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 40px;
+        text-align: justify;
+      }
+
+      .steps {
+        list-style: none;
+        counter-reset: step-counter;
+      }
+
+      .steps li {
+        counter-increment: step-counter;
+        margin-bottom: 30px;
+        padding-left: 50px;
+        position: relative;
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+
+      .steps li::before {
+        content: counter(step-counter) ".";
+        position: absolute;
+        left: 0;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #ff6600;
+      }
+
+      @media (max-width: 1200px) {
+        main {
+          flex-direction: column;
+        }
+
+        .shop-image {
+          min-height: 300px;
+        }
+
+        .lesson-content {
+          padding: 40px 50px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .back-button {
+          top: 10px;
+          left: 10px;
+          padding: 8px 12px;
+        }
+
+        .back-button::before {
+          font-size: 1.5rem;
+        }
+
+        .shop-image {
+          min-height: 250px;
+        }
+
+        .lesson-content {
+          padding: 30px 25px;
+        }
+
+        .lesson-content h1 {
+          font-size: 2rem;
+        }
+
+        .lesson-content h2 {
+          font-size: 1.3rem;
+        }
+
+        .intro-text {
+          font-size: 1rem;
+        }
+
+        .steps li {
+          font-size: 0.95rem;
+          padding-left: 35px;
+        }
+
+        .steps li::before {
+          font-size: 1.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <button class="back-button" onclick="history.back()"></button>
+
+    <main>
+      <div>
+        <img class="shop-image" src="images/image 7.png" alt="Guitar shop" />
+      </div>
+
+      <div class="lesson-content">
+        <h1>Free Lesson!</h1>
+        <h2>Let's Discover "The Light Finger"</h2>
+
+        <p class="intro-text">
+          The first step in finding "The Incredible Lightness" is to discover
+          The Light Finger. The Light Finger is the completely relaxed finger,
+          brought to the string, and touching the string, with only the weight
+          of the finger. It does not press the string down until told to do so.
+          To discover the sensation of the Light Finger, do this:
+        </p>
+
+        <ol class="steps">
+          <li>
+            Raise your arms in front of you, without the guitar, and take hold
+            of the index finger of your left hand with the thumb and index
+            finger of your right hand. Completely relax the left index, and
+            wiggle it around with your right hand. This is the Light Finger.
+          </li>
+
+          <li>
+            Touch the palm of your right hand with your left index. Raise the
+            left index two inches from the palm. Now let it drop by it's own
+            weight back to your palm, touching it very lightly, with no
+            pressure. This is how the finger feels when it first touches the
+            string.
+          </li>
+
+          <li>
+            Now hold the guitar, paying attention to the being comfortable and
+            relaxed throughout the body, and slowly raise your relaxed left arm
+            up to the neck, bringing the hand up so that the index finger is
+            lined up with the ninth fret. Have your fingers in a relaxed curl
+            over the 6 th string. Allow your light, relaxed middle finger to
+            fall to the 6 th string, behind the 10 th fret, so that it touches
+            the string, but applies no pressure. Look at the string under your
+            finger, and see the distance between the string and the fingerboard.
+            Make sure the string does not get move at all down toward the fret.
+          </li>
+
+          <li>
+            Raise your finger an inch, and then bring it back to touch the
+            string again in the same way. Do this over and over, touching the
+            string with the Light Finger, bringing it away, and touching it
+            again. This is called Finger Flapping. Do this a few times with each
+            finger every day. Make sure you keep the inactive fingers as relaxed
+            as possible while touching the string with the active finger. This
+            will get you used to the feeling, and over time, very sensitive to
+            the feeling of complete relaxation
+          </li>
+        </ol>
+      </div>
+    </main>
+  </body>
+</html>

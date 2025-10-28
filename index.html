@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Jim's Guitar Shop - Home Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "New Rocker", cursive;
+        background-color: #f5f5f5;
+      }
+
+      header {
+        background-image: url("/images/Group 2 (2).png");
+        background-size: cover;
+        background-position: center;
+        height: 220px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 80px;
+        position: relative;
+        text-align: left;
+      }
+
+      .logo {
+        font-size: 4rem;
+        font-weight: bold;
+        color: white;
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+        font-family: "New Rocker", cursive;
+      }
+
+      nav {
+        display: flex;
+        gap: 60px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        transition: transform 0.3s ease;
+      }
+
+      nav a:hover {
+        transform: scale(1.1);
+      }
+
+      main {
+        max-width: 1400px;
+        margin: 80px auto;
+        padding: 0 40px;
+        display: flex;
+        align-items: center;
+        gap: 80px;
+      }
+
+      .shop-image {
+        flex: 1;
+        max-width: 600px;
+      }
+
+      .shop-image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .welcome-section {
+        flex: 1;
+        text-align: center;
+      }
+
+      .welcome-section h1 {
+        font-size: 4rem;
+        font-family: "New Rocker", cursive;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        text-align: left;
+      }
+
+      .welcome-section h2 {
+        font-size: 3rem;
+        font-family: "New Rocker", cursive;
+        margin-bottom: 30px;
+        text-align: left;
+      }
+
+      .tagline {
+        font-size: 2.5rem;
+        font-family: "New Rocker", cursive;
+        font-weight: bold;
+        margin: 40px 0;
+        text-align: left;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background-color: #8b0000;
+        color: white;
+        padding: 20px 50px;
+        font-size: 1.8rem;
+        font-family: "Copperplate", fantasy;
+        text-decoration: none;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s ease;
+        align-items: flex-start;
+      }
+
+      .cta-button:hover {
+        background-color: #660000;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      }
+
+      @media (max-width: 1200px) {
+        main {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .logo {
+          font-size: 3rem;
+        }
+
+        nav a {
+          font-size: 2rem;
+        }
+
+        .welcome-section h1 {
+          font-size: 3rem;
+        }
+
+        .welcome-section h2 {
+          font-size: 2.5rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          height: auto;
+          padding: 30px 20px;
+          gap: 20px;
+        }
+
+        nav {
+          gap: 30px;
+        }
+
+        nav a {
+          font-size: 1.5rem;
+        }
+
+        .logo {
+          font-size: 2.5rem;
+        }
+
+        .welcome-section h1 {
+          font-size: 2rem;
+        }
+
+        .welcome-section h2 {
+          font-size: 1.8rem;
+        }
+
+        .tagline {
+          font-size: 1.5rem;
+        }
+
+        .cta-button {
+          font-size: 1.3rem;
+          padding: 15px 35px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <h1 class="logo">Jim's Guitar Shop</h1>
+      </a>
+      <nav>
+        <a href="table.html">Shop</a>
+        <a href="history.html">History</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="shop-image">
+        <img src="/images/shopfront 1.png" alt="Jim's Guitar Shop Storefront" />
+      </div>
+
+      <div class="welcome-section">
+        <h1>Welcome to</h1>
+        <h1>Jim's Guitar Shop!!!</h1>
+        <p class="tagline">Where Music THRIVES!</p>
+        <a href="announcements.html" class="cta-button"
+          >check out our announcements</a
+        >
+      </div>
+    </main>
+  </body>
+</html>

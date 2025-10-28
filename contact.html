@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap"
+      rel="stylesheet"
+    />
+    <title>Jim's Guitar Shop - Contact</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "New Rocker", cursive;
+      }
+
+      header {
+        background-image: url("/images/Group\ 2\ \(2\).png");
+        background-size: cover;
+        background-position: center;
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 80px;
+        position: relative;
+      }
+
+      .logo {
+        font-size: 3.5rem;
+        font-weight: bold;
+        color: white;
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+        font-family: "New Rocker", cursive;
+      }
+
+      nav {
+        display: flex;
+        gap: 50px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 2rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        transition: all 0.3s ease;
+      }
+
+      nav a:hover {
+        transform: scale(1.05);
+      }
+
+      nav a.active {
+        text-decoration: underline;
+        text-decoration-thickness: 3px;
+        text-underline-offset: 8px;
+      }
+
+      main {
+        max-width: 1400px;
+        margin: 60px auto;
+        padding: 0 60px;
+        display: flex;
+        gap: 80px;
+      }
+
+      .contact-form {
+        flex: 1;
+        background: white;
+        padding: 50px;
+        border-radius: 10px;
+      }
+
+      .contact-form h1 {
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        font-family: "New Rocker", cursive;
+      }
+
+      .form-group {
+        margin-bottom: 30px;
+      }
+
+      .form-group label {
+        display: block;
+        font-size: 1.5rem;
+        font-family: "New Rocker", cursive;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 1.1rem;
+        border: 2px solid #333;
+        border-radius: 25px;
+        font-family: "New Rocker", cursive;
+      }
+
+      .form-group textarea {
+        border-radius: 20px;
+        resize: vertical;
+        min-height: 150px;
+      }
+
+      .contact-info {
+        flex: 1;
+        background: white;
+        padding: 50px;
+        border-radius: 10px;
+      }
+
+      .contact-info h1 {
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        font-family: "New Rocker", cursive;
+      }
+
+      .info-item {
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+        line-height: 1.6;
+      }
+
+      .info-item strong {
+        font-family: "New Rocker", cursive;
+      }
+
+      .social-media {
+        margin-top: 60px;
+      }
+
+      .social-media h2 {
+        font-size: 2rem;
+        font-family: "New Rocker", cursive;
+        margin-bottom: 30px;
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+      }
+
+      .social-icons img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+      }
+
+      .social-icons img:hover {
+        transform: scale(1.1);
+      }
+
+      @media (max-width: 1200px) {
+        main {
+          flex-direction: column;
+        }
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          height: auto;
+          padding: 20px;
+          gap: 15px;
+        }
+
+        .logo {
+          font-size: 2rem;
+        }
+
+        nav {
+          gap: 25px;
+        }
+
+        nav a {
+          font-size: 1.3rem;
+        }
+
+        main {
+          padding: 0 20px;
+          margin: 40px auto;
+        }
+
+        .contact-form,
+        .contact-info {
+          padding: 30px;
+        }
+
+        .contact-form h1,
+        .contact-info h1 {
+          font-size: 2rem;
+        }
+
+        .social-icons img {
+          width: 60px;
+          height: 60px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <h1 class="logo">Jim's Guitar Shop</h1>
+      </a>
+      <nav>
+        <a href="table.html">Shop</a>
+        <a href="history.html">History</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contact-form">
+        <h1>Contact Us</h1>
+        <form>
+          <div class="form-group">
+            <label for="firstname">First Name:</label>
+            <input
+              type="text"
+              id="firstname"
+              name="firstname"
+              placeholder="Ved"
+            />
+          </div>
+          <div class="form-group">
+            <label for="lastname">Last Name:</label>
+            <input
+              type="text"
+              id="lastname"
+              name="lastname"
+              placeholder="Naykude"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="v.naykude@palantir.com"
+            />
+          </div>
+          <div class="form-group">
+            <label for="comment">Comment:</label>
+            <textarea
+              id="comment"
+              name="comment"
+              placeholder="Leave a comment..."
+            ></textarea>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h1>Our Information</h1>
+        <div class="info-item"><strong>Phone:</strong> 6338-0886</div>
+        <div class="info-item"><strong>Fax:</strong> 6338-0886</div>
+        <div class="info-item">
+          <strong>Address:</strong> 5 Mandarin Avenue, Marina Square, Singapore
+          039797
+        </div>
+        <div class="info-item"><strong>Email:</strong> Jim@ goodhost.com</div>
+        <div class="info-item">
+          <strong>Hours:</strong> 9:00AM – 5:00PM Sunday – Saturday
+        </div>
+
+        <div class="social-media">
+          <h2>Find Our Social Media!</h2>
+          <div class="social-icons">
+            <img src="images/tiktok.png" alt="TikTok" />
+            <img src="images/ved.png" alt="Profile" />
+            <img src="images/instagram.png" alt="Instagram" />
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
